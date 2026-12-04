@@ -1,3 +1,5 @@
+**English version: [README.md](README.md)**
+
 # Sis
 
 ![杏子](xingzi.png)
