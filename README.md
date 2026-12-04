@@ -1,3 +1,5 @@
+**繁體中文版：[README.zh-Hant.md](README.zh-Hant.md)**
+
 # Sis
 
 ![Xingzi](xingzi.png)
