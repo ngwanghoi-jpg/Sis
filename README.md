@@ -8,6 +8,8 @@ Sis is a local-first AI companion for Android, built around Cantonese. Her avata
 
 > **Status:** in development. The code will be public soon; a public download will be available after internal testing. There is no release APK yet.
 
+![Coming soon](coming-soon.webp)
+
 Sis is free to use. Because of living costs and development costs, the author asks for donations to support it; the donation link will be added once the GitHub Sponsors application is approved.
 
 ## What Sis does
