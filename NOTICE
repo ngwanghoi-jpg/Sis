@@ -1,0 +1,76 @@
+Sis — NOTICE
+
+Sis is released under the GNU Affero General Public License v3.0 (AGPLv3).
+See LICENSE for the full text.
+
+Sis builds on the work of others. The following notices apply to the
+third-party components used by Sis.
+
+1. Mesh Avatar Studio — the .mavatar format and playback runtime
+   used for Sis's avatar.
+   Copyright (c) 2026 Yuki Shindo
+   MIT License — the full text follows:
+   https://shinshin86.github.io/mesh-avatar-studio/
+
+   MIT License
+
+   Copyright (c) 2026 Yuki Shindo
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. words.hk — the Cantonese dictionary data used for pronunciation.
+   Dictionary content: Non-Commercial Open Data License 1.0.
+   Wordlist and pronunciation data: public domain.
+   https://words.hk
+
+3. LJSpeech (Linda Johnson) — the public-domain voice data behind
+   Sis's voice.
+
+4. Local Dream (xororz) — the on-device image-generation backend
+   (Stable Diffusion 1.5, running on NPU).
+   Licensed under CC BY-NC 4.0:
+   https://creativecommons.org/licenses/by-nc/4.0/
+   https://github.com/xororz/local-dream
+
+5. Absolute Reality — the image model weights run by that backend.
+   Licensed under CC BY-NC 4.0:
+   https://creativecommons.org/licenses/by-nc/4.0/
+   https://huggingface.co/xororz/sd-qnn
+
+6. Qualcomm AI Runtime SDK — the proprietary NPU runtime used by
+   the image backend. Used under Qualcomm's licence terms.
+
+7. "New Feeling" by FLASH BEAT (OpenTracks) — the background music
+   of the opening animation. Free to use, including commercially,
+   with credit; redistribution of the original file and use in adult
+   content are not permitted.
+   Credit: "BGM: New Feeling by FLASH BEAT (OpenTracks)"
+
+8. Google Gemma models (Gemma 4 E2B, Gemma 3 1B) — used under the
+   Google Gemma Terms of Use.
+   https://ai.google.dev/gemma/terms
+
+9. MOSS-TTS-Nano (OpenMOSS), M5-TTS (ASLP-lab), Qwen3-0.6B —
+   Apache License 2.0:
+   https://www.apache.org/licenses/LICENSE-2.0
+
+Special thanks to hobpond, who answered our questions about the runtime
+cost of speech presets on a phone and published a comparison of
+Cantonese speech samples (1.7B / 0.6B / Ming):
+https://github.com/dandelion-love/qwen3-tts-cantonese-recipe/wiki/Cantonese-samples-1.7B-0.6B-Ming
