@@ -10,7 +10,7 @@ Sis is a local-first AI companion for Android, built around Cantonese. Her avata
 
 ![Coming soon](coming-soon.webp)
 
-Sis is free to use. Because of living costs and development costs, the author asks for donations to support it; the donation link will be added once the GitHub Sponsors application is approved.
+Sis is free to use. Because of living costs and development costs, the author asks for donations to support it \u2014 you can sponsor via [GitHub Sponsors](https://github.com/sponsors/ngwanghoi-jpg). Donations are entirely voluntary.
 
 ## What Sis does
 
