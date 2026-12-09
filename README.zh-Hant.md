@@ -10,7 +10,7 @@ Sis 是一款以廣東話為中心的本地優先 Android AI 助手。她的形�
 
 ![Coming soon](coming-soon.webp)
 
-Sis 免費使用。由於生活壓力及開發成本，作者請求捐款支持；捐款連結將於 GitHub Sponsors 申請通過後提供。
+Sis 免費使用。由於生活壓力及開發成本，作者請求捐款支持——可以經 [GitHub Sponsors](https://github.com/sponsors/ngwanghoi-jpg) 贊助。捐款全屬自願。
 
 ## Sis 的功能
 
