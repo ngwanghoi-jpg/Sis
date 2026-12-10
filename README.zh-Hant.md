@@ -12,6 +12,11 @@ Sis 是一款以廣東話為中心的本地優先 Android AI 助手。她的形�
 
 Sis 免費使用。由於生活壓力及開發成本，作者請求捐款支持——可以經 [GitHub Sponsors](https://github.com/sponsors/ngwanghoi-jpg) 贊助。捐款全屬自願。
 
+## 報告
+
+- [擬識系統報告（繁體中文）](docs/nishi-system-report/nishi-system-report-zh-Hant.md)——內在覆核機制的運作方式：模型訓練成績、規則閘與驗證狀態。附圖表及分數。
+- [Nishi system report (English)](docs/nishi-system-report/nishi-system-report-en.md)
+
 ## Sis 的功能
 
 - **對話，以廣東話為先。** Sis 能夠以廣東話（繁體中文）理解與回答，並會以提問所使用的語言回覆——廣東話、英文及其他語言皆可。
@@ -35,7 +40,7 @@ Sis 全部在本機運行，但裝置內的模型對硬件有一定要求：
 以下模型全部在本機運行。
 
 - **Gemma 4 E2B**——對話與推理（Google，遵循 Gemma 使用條款）。
-- **Gemma 3 1B**——學習循環專用的覆核模型。*開發中：* 模型仍在訓練，現時覆核循環由主模型執行。
+- **Gemma 3 1B**——學習循環專用的覆核模型。*訓練已完成（v23+DPO，最終版本）：* 模型現正連同規則閘接入覆核循環，現時覆核循環由主模型執行。
 - **Qwen3-0.6B INT4**——將每項請求路由至相應功能（Apache-2.0）。
 - **MOSS-TTS-Nano 廣東話微調版**——主語音（Apache-2.0，OpenMOSS）。
 - **M5-TTS INT8**——後備語音（Apache-2.0，ASLP-lab）。
