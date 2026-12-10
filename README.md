@@ -12,6 +12,11 @@ Sis is a local-first AI companion for Android, built around Cantonese. Her avata
 
 Sis is free to use. Because of living costs and development costs, the author asks for donations to support it — you can sponsor via [GitHub Sponsors](https://github.com/sponsors/ngwanghoi-jpg). Donations are entirely voluntary.
 
+## Reports
+
+- [Nishi system report (English)](docs/nishi-system-report/nishi-system-report-en.md) — how the inner review loop works: model training results, the rule gate, and verification status. With charts and scores.
+- [擬識系統報告（繁體中文）](docs/nishi-system-report/nishi-system-report-zh-Hant.md)
+
 ## What Sis does
 
 - **Chat, in Cantonese first.** Sis understands and replies in Cantonese (Traditional Chinese), and answers in the language you ask in — Cantonese, English, and more.
@@ -35,7 +40,7 @@ Sis runs entirely on your phone, but the on-device models need a capable device:
 The models below all run on the device.
 
 - **Gemma 4 E2B** — conversation and reasoning (Google, under the Gemma Terms of Use).
-- **Gemma 3 1B** — the dedicated review model for the learning loop. *In development:* it is still being trained, so the review loop currently runs on the main model.
+- **Gemma 3 1B** — the dedicated review model for the learning loop. *Training complete (v23+DPO, final version):* the model is being integrated into the review loop together with a rule gate, so the review loop currently runs on the main model.
 - **Qwen3-0.6B INT4** — routes each request to the right capability (Apache-2.0).
 - **MOSS-TTS-Nano, Cantonese fine-tune** — the main voice (Apache-2.0, OpenMOSS).
 - **M5-TTS INT8** — the backup voice (Apache-2.0, ASLP-lab).
