@@ -256,3 +256,7 @@ Three bugs were found and fixed during simulation: a prefix polluting subject pa
 - **Data sources**: training and checks ran on Kaggle GPUs; the merged model is about 1.9 GB; simulation ran on the development machine.
 - **This report does not contain**: check question texts, training data rows, DPO preference pairs, fact lines from the memory layers, or any personal data.
 - **Provenance**: the Nishi system (excluding the base model) is an original design and implementation of this project; the full design history is an internal record and is not published.
+
+## Progress update (2026-12-20)
+
+The tag-tree direction passed blind evaluation: on 600 untaught words, decomposition meaning did not lose to the base model (main score 0.544 vs 0.535, paired diff +0.009; "not worse" proven, "better" not). A head-to-head then proved the old segment-3 training diluted segment 2 (0.456 vs 0.544); the cause was copied-template synthetic data. After redoing segment 3 (varied examples, source tags, tree-context rows, halved learning rate), the new segment 3 beat segment 2 (0.589 vs 0.549, paired diff +0.039, 95% CI +0.004..+0.076). Lesson: copied templates teach slogan recitation, not judgment. Next: formal-judge recheck, phone-format conversion, review-layer trial (proposals only, no automatic changes).
